@@ -1,0 +1,15 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+*.pyc
+*.gz
+*.zip
+*.npz
+*.pkl
+*.joblib
+*.pt
+*.parquet
+*.csv
+*.tmp
+data/
